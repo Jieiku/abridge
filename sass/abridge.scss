@@ -1054,15 +1054,12 @@ $coderoundhighlight: false !default;//round corners on highlighted code blocks
       background-color: unset;
     }
   }
-  // Code-copy button retains the compact appearance of the icon it replaced.
+  // code copy button
   .cc {
     padding: 0;
     background-color: transparent;
     border-radius: 0;
     line-height: inherit;
-  }
-  // code copy button
-  .cc {
     cursor: pointer;
     z-index: 9;
     position: absolute;

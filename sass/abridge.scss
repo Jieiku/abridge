@@ -1111,9 +1111,10 @@ $coderoundhighlight: false !default;//round corners on highlighted code blocks
     color: var(--cr);
   }
   button,
-  [type="button" i],
-  [type="submit" i],
-  [type="reset" i] {
+  .svg,
+  [type="button"],
+  [type="submit"],
+  [type="reset"] {
     //-webkit-appearance: button;
     display: inline-block;
     text-align: center;
@@ -1125,15 +1126,16 @@ $coderoundhighlight: false !default;//round corners on highlighted code blocks
     transition: opacity .25s;
   }
   button:hover,
-  [type="button" i]:hover,
-  [type="submit" i]:hover,
-  [type="reset" i]:hover {
+  .svg:hover,
+  [type="button"]:hover,
+  [type="submit"]:hover,
+  [type="reset"]:hover {
     opacity: .75;
   }
   button[disabled],
-  [type="button" i][disabled],
-  [type="submit" i][disabled],
-  [type="reset" i][disabled] {
+  [type="button"][disabled],
+  [type="submit"][disabled],
+  [type="reset"][disabled] {
     opacity: .5;
   }
 }
@@ -1153,10 +1155,10 @@ $coderoundhighlight: false !default;//round corners on highlighted code blocks
   }
   // flagged by yellow lab tools, and not entirely necessary, so disabled for now.
   //select,
-  //input:not([size]) input:not([type="button" i]) input:not([type="submit" i]) input:not([type="reset" i]) input:not([type="checkbox" i]) input:not([type="radio" i]) {
+  //input:not([size]) input:not([type="button"]) input:not([type="submit"]) input:not([type="reset"]) input:not([type="checkbox"]) input:not([type="radio"]) {
   //  width: 100%;
   //}
-  [type="color" i] {
+  [type="color"] {
     min-height: 2.125rem;
   }
   select:not([multiple]):not([size]) {
